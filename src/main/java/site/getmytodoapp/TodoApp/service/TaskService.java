@@ -60,7 +60,7 @@ public class TaskService {
         return null;
     }
 
-    public boolean markasCompletedOrUnCompleted(int task_id) {
+    public boolean markasCompletedOrUnCompleted(int task_id) throws TaskNotFoundException {
         Tasks tasks = tasksRepository.findById(task_id).orElse(null);
         if (tasks!=null) {
             if (!tasks.isCompleted()) {
@@ -76,5 +76,4 @@ public class TaskService {
         }
         throw new TaskNotFoundException("Task Not Found!");
     }
-
 }

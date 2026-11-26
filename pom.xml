@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>site.getmytodoapp</groupId>
 	<artifactId>TodoApp</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.1-SNAPSHOT-${author.name}</version>
 	<name/>
 	<description/>
 	<url/>
@@ -27,8 +27,12 @@
 		<url/>
 	</scm>
 	<properties>
+		<author.name>Omborse</author.name>
 		<java.version>17</java.version>
 	</properties>
+
+	<packaging>jar</packaging>
+
 	<dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
